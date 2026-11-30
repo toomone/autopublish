@@ -12,11 +12,11 @@
 ## AZURE WEEKLY BLOG
 
 <!-- AZUREWEEKLY:START -->
+- [#590 - 29th November 2026](https://azureweekly.info/issue-590)
 - [#589 - 22nd November 2026](https://azureweekly.info/issue-589)
 - [#588 - 15th November 2026](https://azureweekly.info/issue-588)
 - [#587 - 8th November 2026](https://azureweekly.info/issue-587)
 - [#586 - 1st November 2026](https://azureweekly.info/issue-586)
-- [#585 - 25th October 2026](https://azureweekly.info/issue-585)
 <!-- AZUREWEEKLY:END -->
 
 ## AZURE INFOHUB BLOG 
