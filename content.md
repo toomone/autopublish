@@ -1,11 +1,11 @@
 ## MS DEV BLOG DEVOPS 
 
 <!-- DEVBLOGDEVOPS:START -->
+- [December patches for Azure DevOps Server](https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/)
 - [Enterprise Live Migrations is now generally available](https://devblogs.microsoft.com/devops/elm/)
 - [Agentic Autofix for GitHub Advanced Security for Azure DevOps is in public preview](https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/)
 - [New guidance to optimize Git performance in Azure Repos](https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/)
 - [Copilot Code Reviews for Azure Repos is generally available](https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/)
-- [Azure DevOps integration with the GitHub Copilot app (public preview)](https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/)
 <!-- DEVBLOGDEVOPS:END -->
 
 
